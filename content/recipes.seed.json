@@ -1,0 +1,1155 @@
+{
+  "ageGroups": [
+    {
+      "ageGroup": "6-8-bulan",
+      "label": "6 - 8 BULAN",
+      "recipes": [
+        {
+          "id": "6-8-bubur-kembung-labu",
+          "title": "Bubur Kembung Labu Kuning",
+          "servings": 1,
+          "vessel": "mangkuk",
+          "ingredients": [
+            {
+              "food": "nasi",
+              "g": 40,
+              "note": "4 sdm"
+            },
+            {
+              "food": "kembung",
+              "g": 20,
+              "note": "tanpa duri dan kulit"
+            },
+            {
+              "food": "labu",
+              "g": 30,
+              "note": "potong dadu"
+            },
+            {
+              "food": "santan",
+              "g": 30,
+              "note": "3 sdm"
+            },
+            {
+              "food": "minyak-kelapa",
+              "g": 5,
+              "note": "1 sdt"
+            },
+            "Air matang 150 ml"
+          ],
+          "instructions": [
+            "Kukus ikan kembung sampai matang, lalu periksa dan buang semua duri dengan jari.",
+            "Rebus nasi dan labu dengan air sampai sangat lunak.",
+            "Masukkan ikan, santan, dan minyak kelapa. Masak sambil diaduk sampai mendidih.",
+            "Haluskan, lalu saring dengan saringan kawat sampai lembut dan kental, tidak encer."
+          ],
+          "fruit": "Mangga matang, kerok halus"
+        },
+        {
+          "id": "6-8-bubur-jagung-kelor-telur",
+          "title": "Bubur Jagung Kelor Telur",
+          "servings": 1,
+          "vessel": "mangkuk",
+          "ingredients": [
+            {
+              "food": "jagung",
+              "g": 50,
+              "note": "5 sdm"
+            },
+            {
+              "food": "telur",
+              "g": 30,
+              "note": "kocok"
+            },
+            {
+              "food": "kelor",
+              "g": 5,
+              "note": "daun muda, tanpa tangkai"
+            },
+            {
+              "food": "santan",
+              "g": 20,
+              "note": "2 sdm"
+            },
+            {
+              "food": "minyak-kelapa",
+              "g": 3,
+              "note": "1/2 sdt"
+            },
+            "Air matang 200 ml"
+          ],
+          "instructions": [
+            "Rebus jagung dengan air sampai empuk.",
+            "Haluskan jagung, lalu saring untuk membuang kulit arinya.",
+            "Didihkan lagi bubur jagung, masukkan telur kocok dan aduk sampai telur matang penuh.",
+            "Tambahkan daun kelor, santan, dan minyak kelapa. Masak 3 menit.",
+            "Haluskan, lalu saring dengan saringan kawat sampai lembut dan kental, tidak encer."
+          ],
+          "fruit": "Pisang matang, lumatkan"
+        },
+        {
+          "id": "6-8-bubur-layang-ubi",
+          "title": "Bubur Layang Ubi Jalar",
+          "servings": 1,
+          "vessel": "mangkuk",
+          "ingredients": [
+            {
+              "food": "ubi",
+              "g": 70,
+              "note": "1 potong sedang"
+            },
+            {
+              "food": "layang",
+              "g": 25,
+              "note": "tanpa duri dan kulit"
+            },
+            {
+              "food": "santan",
+              "g": 30,
+              "note": "3 sdm"
+            },
+            {
+              "food": "tomat",
+              "g": 10,
+              "note": "tanpa biji dan kulit"
+            },
+            {
+              "food": "minyak-kelapa",
+              "g": 4,
+              "note": "1 sdt kurang"
+            },
+            "Air matang 100 ml"
+          ],
+          "instructions": [
+            "Kukus ubi jalar dan ikan layang sampai matang.",
+            "Buang semua duri ikan, lalu periksa sekali lagi dengan jari.",
+            "Masak ubi, ikan, tomat, santan, minyak, dan air sampai mendidih.",
+            "Haluskan, lalu saring dengan saringan kawat sampai lembut dan kental, tidak encer."
+          ],
+          "fruit": "Pepaya matang, lumatkan"
+        },
+        {
+          "id": "6-8-bubur-udang-labu",
+          "title": "Bubur Udang Labu Kuning",
+          "servings": 1,
+          "vessel": "mangkuk",
+          "ingredients": [
+            {
+              "food": "nasi",
+              "g": 40,
+              "note": "4 sdm"
+            },
+            {
+              "food": "udang",
+              "g": 20,
+              "note": "kupas, buang kepala dan kotoran punggung"
+            },
+            {
+              "food": "labu",
+              "g": 30,
+              "note": "potong dadu"
+            },
+            {
+              "food": "santan",
+              "g": 25,
+              "note": "2,5 sdm"
+            },
+            {
+              "food": "minyak-kelapa",
+              "g": 5,
+              "note": "1 sdt"
+            },
+            "Air matang 150 ml"
+          ],
+          "instructions": [
+            "Cincang udang sampai halus.",
+            "Rebus nasi dan labu dengan air sampai sangat lunak.",
+            "Masukkan udang, santan, dan minyak. Masak sampai udang berwarna jingga dan matang penuh.",
+            "Haluskan, lalu saring dengan saringan kawat sampai lembut dan kental, tidak encer."
+          ],
+          "fruit": "Mangga matang, kerok halus",
+          "notes": "Saat pertama kali memberi udang, mulai dari sedikit dan amati tanda alergi seperti ruam, bengkak, atau muntah."
+        },
+        {
+          "id": "6-8-bubur-kacang-hijau-pisang",
+          "title": "Bubur Kacang Hijau Pisang",
+          "servings": 1,
+          "vessel": "mangkuk",
+          "ingredients": [
+            {
+              "food": "kacang-hijau",
+              "g": 60,
+              "note": "6 sdm"
+            },
+            {
+              "food": "pisang",
+              "g": 40,
+              "note": "1/2 buah, kukus"
+            },
+            {
+              "food": "santan",
+              "g": 40,
+              "note": "4 sdm"
+            },
+            {
+              "food": "minyak-kelapa",
+              "g": 3,
+              "note": "1/2 sdt"
+            },
+            "Air matang 100 ml"
+          ],
+          "instructions": [
+            "Rebus kacang hijau sampai pecah dan sangat lunak.",
+            "Kukus pisang kepok sampai empuk.",
+            "Masak kacang hijau, pisang, santan, minyak, dan air sampai mendidih.",
+            "Haluskan, lalu saring dengan saringan kawat sampai lembut dan kental, tidak encer."
+          ],
+          "notes": "Cocok untuk selingan. Pada makan utama, tetap beri ikan, telur, atau daging."
+        }
+      ]
+    },
+    {
+      "ageGroup": "9-11-bulan",
+      "label": "9-11 BULAN",
+      "recipes": [
+        {
+          "id": "9-11-nasi-tim-kembung-kelor",
+          "title": "Nasi Tim Kembung Kelor",
+          "servings": 1,
+          "vessel": "mangkuk",
+          "ingredients": [
+            {
+              "food": "nasi",
+              "g": 45,
+              "note": "4,5 sdm"
+            },
+            {
+              "food": "kembung",
+              "g": 22,
+              "note": "tanpa duri, cincang halus"
+            },
+            {
+              "food": "kelor",
+              "g": 5,
+              "note": "daun muda, iris halus"
+            },
+            {
+              "food": "tomat",
+              "g": 10,
+              "note": "cincang"
+            },
+            {
+              "food": "santan",
+              "g": 25,
+              "note": "2,5 sdm"
+            },
+            {
+              "food": "minyak-kelapa",
+              "g": 4,
+              "note": "1 sdt kurang"
+            },
+            "Air matang 100 ml"
+          ],
+          "instructions": [
+            "Kukus ikan kembung, buang semua duri, lalu cincang halus.",
+            "Masak nasi dengan air dan santan sampai lembek.",
+            "Masukkan ikan, tomat, daun kelor, dan minyak. Masak 3 sampai 5 menit.",
+            "Sajikan dengan tekstur cincang halus, tidak perlu disaring."
+          ],
+          "fruit": "Pisang matang, potong kecil"
+        },
+        {
+          "id": "9-11-barobbo-udang-labu",
+          "title": "Barobbo Udang Labu",
+          "servings": 1,
+          "vessel": "mangkuk",
+          "ingredients": [
+            {
+              "food": "jagung",
+              "g": 50,
+              "note": "sisir atau parut"
+            },
+            {
+              "food": "nasi",
+              "g": 20,
+              "note": "2 sdm"
+            },
+            {
+              "food": "udang",
+              "g": 18,
+              "note": "kupas, cincang halus"
+            },
+            {
+              "food": "labu",
+              "g": 20,
+              "note": "potong dadu kecil"
+            },
+            {
+              "food": "kangkung",
+              "g": 10,
+              "note": "daun saja, iris halus"
+            },
+            {
+              "food": "minyak-kelapa",
+              "g": 5,
+              "note": "1 sdt"
+            },
+            "Air matang 200 ml"
+          ],
+          "instructions": [
+            "Rebus jagung, nasi, dan labu sampai lunak dan mengental.",
+            "Tumis udang dengan minyak kelapa sampai matang penuh.",
+            "Masukkan udang dan kangkung ke bubur, masak sampai sayur layu.",
+            "Lumatkan kasar dengan sendok sebelum disajikan."
+          ],
+          "fruit": "Mangga matang, potong kecil",
+          "notes": "Barobbo adalah bubur jagung khas Sulawesi Selatan. Versi bayi ini tanpa garam, merica, dan penyedap."
+        },
+        {
+          "id": "9-11-tim-bandeng-ubi",
+          "title": "Tim Bandeng Ubi Bayam",
+          "servings": 1,
+          "vessel": "mangkuk",
+          "ingredients": [
+            {
+              "food": "ubi",
+              "g": 70,
+              "note": "potong dadu"
+            },
+            {
+              "food": "bandeng",
+              "g": 25,
+              "note": "tanpa duri, cincang halus"
+            },
+            {
+              "food": "bayam",
+              "g": 10,
+              "note": "iris halus"
+            },
+            {
+              "food": "santan",
+              "g": 25,
+              "note": "2,5 sdm"
+            },
+            {
+              "food": "minyak-kelapa",
+              "g": 4,
+              "note": "1 sdt kurang"
+            }
+          ],
+          "instructions": [
+            "Kukus bandeng sampai matang. Bandeng berduri halus, jadi suwir tipis dan periksa dua kali.",
+            "Kukus ubi jalar sampai empuk, lalu lumatkan kasar.",
+            "Campur ubi, bandeng, bayam, santan, dan minyak dalam mangkuk tahan panas.",
+            "Kukus lagi 10 menit, lalu sajikan hangat."
+          ],
+          "fruit": "Pepaya matang, potong kecil"
+        },
+        {
+          "id": "9-11-tim-telur-kacang-hijau",
+          "title": "Nasi Tim Telur Kacang Hijau",
+          "servings": 1,
+          "vessel": "mangkuk",
+          "ingredients": [
+            {
+              "food": "nasi",
+              "g": 35,
+              "note": "3,5 sdm"
+            },
+            {
+              "food": "telur",
+              "g": 30,
+              "note": "kocok"
+            },
+            {
+              "food": "kacang-hijau",
+              "g": 20,
+              "note": "2 sdm"
+            },
+            {
+              "food": "labu",
+              "g": 20,
+              "note": "parut"
+            },
+            {
+              "food": "minyak-kelapa",
+              "g": 4,
+              "note": "1 sdt kurang"
+            },
+            "Air matang 100 ml"
+          ],
+          "instructions": [
+            "Lumatkan kacang hijau rebus dengan sendok.",
+            "Masak nasi, kacang hijau, labu, dan air sampai lembek.",
+            "Masukkan telur kocok dan minyak, aduk sampai telur matang penuh.",
+            "Sajikan hangat dengan tekstur lumat kasar."
+          ],
+          "fruit": "Pisang matang, potong kecil"
+        },
+        {
+          "id": "9-11-bubur-teri-jagung",
+          "title": "Bubur Teri Segar Jagung",
+          "servings": 1,
+          "vessel": "mangkuk",
+          "ingredients": [
+            {
+              "food": "jagung",
+              "g": 50,
+              "note": "sisir halus"
+            },
+            {
+              "food": "nasi",
+              "g": 15,
+              "note": "1,5 sdm"
+            },
+            {
+              "food": "teri",
+              "g": 25,
+              "note": "segar, bukan teri asin"
+            },
+            {
+              "food": "labu",
+              "g": 15,
+              "note": "potong dadu kecil"
+            },
+            {
+              "food": "santan",
+              "g": 25,
+              "note": "2,5 sdm"
+            },
+            {
+              "food": "minyak-kelapa",
+              "g": 3,
+              "note": "1/2 sdt"
+            },
+            "Air matang 200 ml"
+          ],
+          "instructions": [
+            "Cuci teri segar, buang kepalanya, lalu cincang sangat halus.",
+            "Rebus jagung, nasi, dan labu sampai lunak.",
+            "Masukkan teri, santan, dan minyak. Masak sampai teri matang penuh.",
+            "Lumatkan kasar dengan sendok sebelum disajikan."
+          ],
+          "fruit": "Mangga matang, potong kecil",
+          "notes": "Jangan mengganti teri segar dengan teri asin karena kadar garamnya tinggi."
+        }
+      ]
+    },
+    {
+      "ageGroup": "12-23-bulan",
+      "label": "12-23 BULAN",
+      "recipes": [
+        {
+          "id": "12-23-nasi-pallumara-kembung",
+          "title": "Nasi Pallumara Kembung",
+          "servings": 3,
+          "vessel": "mangkuk",
+          "ingredients": [
+            {
+              "food": "nasi",
+              "g": 240,
+              "note": "24 sdm"
+            },
+            {
+              "food": "kembung",
+              "g": 75,
+              "note": "tanpa duri"
+            },
+            {
+              "food": "tomat",
+              "g": 60,
+              "note": "potong dadu"
+            },
+            {
+              "food": "bawang-merah",
+              "g": 15,
+              "note": "iris"
+            },
+            {
+              "food": "bawang-putih",
+              "g": 6,
+              "note": "cincang"
+            },
+            {
+              "food": "minyak-kelapa",
+              "g": 20,
+              "note": "2 sdm"
+            },
+            "Kunyit 1 cm, serai 1 batang, dan sedikit air asam jawa",
+            "Air 500 ml"
+          ],
+          "instructions": [
+            "Tumis bawang merah, bawang putih, kunyit, dan serai dengan minyak kelapa sampai harum.",
+            "Tuang air dan air asam jawa, lalu didihkan.",
+            "Masukkan ikan dan tomat, masak sampai ikan matang.",
+            "Angkat serai, suwir ikan, dan periksa lagi durinya.",
+            "Sajikan dengan nasi dan kuahnya."
+          ],
+          "fruit": "Mangga, potong kecil",
+          "notes": "Pallumara versi anak ini tanpa cabai dan tanpa garam tambahan."
+        },
+        {
+          "id": "12-23-barobbo-telur-kelor",
+          "title": "Barobbo Telur Kelor",
+          "servings": 3,
+          "vessel": "mangkuk",
+          "ingredients": [
+            {
+              "food": "jagung",
+              "g": 240,
+              "note": "sisir"
+            },
+            {
+              "food": "nasi",
+              "g": 45,
+              "note": "4,5 sdm"
+            },
+            {
+              "food": "telur",
+              "g": 100,
+              "note": "2 butir, kocok"
+            },
+            {
+              "food": "kelor",
+              "g": 20,
+              "note": "daun muda"
+            },
+            {
+              "food": "labu",
+              "g": 60,
+              "note": "potong dadu"
+            },
+            {
+              "food": "minyak-kelapa",
+              "g": 12,
+              "note": "1 sdm"
+            },
+            "Serai 1 batang",
+            "Air 900 ml"
+          ],
+          "instructions": [
+            "Rebus jagung, nasi, labu, dan serai sampai mengental.",
+            "Angkat serai, lalu masukkan telur kocok sambil diaduk sampai matang penuh.",
+            "Masukkan daun kelor dan minyak kelapa, masak 3 menit.",
+            "Sajikan hangat."
+          ],
+          "fruit": "Pisang, potong kecil"
+        },
+        {
+          "id": "12-23-sup-bandeng-rumput-laut",
+          "title": "Nasi Sup Bandeng Rumput Laut",
+          "servings": 3,
+          "vessel": "mangkuk",
+          "ingredients": [
+            {
+              "food": "nasi",
+              "g": 240,
+              "note": "24 sdm"
+            },
+            {
+              "food": "bandeng",
+              "g": 75,
+              "note": "tanpa duri"
+            },
+            {
+              "food": "rumput-laut",
+              "g": 45,
+              "note": "rendam, cuci bersih"
+            },
+            {
+              "food": "tomat",
+              "g": 45,
+              "note": "potong dadu"
+            },
+            {
+              "food": "bawang-putih",
+              "g": 6,
+              "note": "cincang"
+            },
+            {
+              "food": "minyak-kelapa",
+              "g": 20,
+              "note": "2 sdm"
+            },
+            "Jahe 1 iris",
+            "Air 600 ml"
+          ],
+          "instructions": [
+            "Rebus rumput laut sampai lunak, tiriskan, lalu cincang sangat halus.",
+            "Kukus bandeng, suwir tipis, dan buang semua durinya.",
+            "Tumis bawang putih dan jahe dengan minyak, tuang air, lalu didihkan.",
+            "Masukkan bandeng, rumput laut, dan tomat. Masak 5 menit.",
+            "Sajikan dengan nasi."
+          ],
+          "fruit": "Pepaya, potong kecil"
+        },
+        {
+          "id": "12-23-nasi-tim-kuda-labu",
+          "title": "Nasi Tim Daging Kuda Labu",
+          "servings": 3,
+          "vessel": "mangkuk",
+          "ingredients": [
+            {
+              "food": "nasi",
+              "g": 225,
+              "note": "22 sdm"
+            },
+            {
+              "food": "kuda",
+              "g": 75,
+              "note": "tanpa lemak, cincang halus"
+            },
+            {
+              "food": "labu",
+              "g": 90,
+              "note": "potong dadu"
+            },
+            {
+              "food": "kacang-panjang",
+              "g": 30,
+              "note": "iris tipis"
+            },
+            {
+              "food": "bawang-merah",
+              "g": 15,
+              "note": "iris"
+            },
+            {
+              "food": "minyak-kelapa",
+              "g": 20,
+              "note": "2 sdm"
+            },
+            "Daun salam 1 lembar",
+            "Air 500 ml"
+          ],
+          "instructions": [
+            "Tumis bawang merah dan daun salam dengan minyak sampai harum.",
+            "Masukkan daging kuda cincang, masak sampai berubah warna.",
+            "Tuang air, lalu masak dengan api kecil sampai daging empuk.",
+            "Masukkan nasi, labu, dan kacang panjang. Masak sampai lembek dan sayur lunak."
+          ],
+          "fruit": "Mangga, potong kecil"
+        },
+        {
+          "id": "12-23-bola-udang-ubi",
+          "title": "Bola Udang Ubi Kukus",
+          "servings": 3,
+          "vessel": "piring",
+          "ingredients": [
+            {
+              "food": "ubi",
+              "g": 210,
+              "note": "kukus, lumatkan"
+            },
+            {
+              "food": "udang",
+              "g": 90,
+              "note": "kupas, cincang halus"
+            },
+            {
+              "food": "telur",
+              "g": 50,
+              "note": "1 butir"
+            },
+            {
+              "food": "tepung-beras",
+              "g": 45,
+              "note": "4,5 sdm"
+            },
+            {
+              "food": "minyak-kelapa",
+              "g": 15,
+              "note": "1,5 sdm"
+            }
+          ],
+          "instructions": [
+            "Campur ubi, udang, telur, tepung beras, dan minyak sampai rata.",
+            "Bentuk bola kecil seukuran satu suap.",
+            "Kukus 20 menit sampai bagian dalamnya matang.",
+            "Belah bola menjadi dua sebelum diberikan agar anak tidak tersedak."
+          ],
+          "fruit": "Pisang, potong kecil"
+        }
+      ]
+    },
+    {
+      "ageGroup": "2-5-tahun",
+      "label": "2-5 TAHUN",
+      "recipes": [
+        {
+          "id": "2-5-kembung-bakar-bening-kelor",
+          "title": "Nasi Kembung Bakar, Bening Kelor Jagung",
+          "servings": 3,
+          "vessel": "piring",
+          "ingredients": [
+            {
+              "food": "nasi",
+              "g": 300,
+              "note": "3 centong"
+            },
+            {
+              "food": "kembung",
+              "g": 150,
+              "note": "3 potong sedang"
+            },
+            {
+              "food": "kelor",
+              "g": 30,
+              "note": "1 genggam"
+            },
+            {
+              "food": "jagung",
+              "g": 90,
+              "note": "sisir"
+            },
+            {
+              "food": "minyak-kelapa",
+              "g": 20,
+              "note": "2 sdm"
+            },
+            "Jeruk nipis, kunyit, dan sedikit garam beryodium",
+            "Air 600 ml"
+          ],
+          "instructions": [
+            "Lumuri ikan dengan jeruk nipis, kunyit, garam, dan minyak. Diamkan 10 menit.",
+            "Bakar ikan sampai matang, jangan sampai gosong.",
+            "Rebus jagung sampai empuk, masukkan daun kelor, lalu masak 2 menit.",
+            "Buang duri ikan, lalu sajikan dengan nasi dan sayur bening."
+          ],
+          "fruit": "Mangga"
+        },
+        {
+          "id": "2-5-layang-kuah-kuning",
+          "title": "Nasi Layang Kuah Kuning",
+          "servings": 3,
+          "vessel": "piring",
+          "ingredients": [
+            {
+              "food": "nasi",
+              "g": 300,
+              "note": "3 centong"
+            },
+            {
+              "food": "layang",
+              "g": 150,
+              "note": "3 potong sedang"
+            },
+            {
+              "food": "santan",
+              "g": 120,
+              "note": "12 sdm"
+            },
+            {
+              "food": "kacang-panjang",
+              "g": 90,
+              "note": "potong pendek"
+            },
+            {
+              "food": "bawang-merah",
+              "g": 15,
+              "note": "haluskan"
+            },
+            {
+              "food": "bawang-putih",
+              "g": 9,
+              "note": "haluskan"
+            },
+            {
+              "food": "minyak-kelapa",
+              "g": 15,
+              "note": "1,5 sdm"
+            },
+            "Kunyit 2 cm, serai 1 batang, dan sedikit garam beryodium",
+            "Air 300 ml"
+          ],
+          "instructions": [
+            "Tumis bawang, kunyit, dan serai dengan minyak sampai harum.",
+            "Tuang air dan santan, aduk sampai mendidih.",
+            "Masukkan kacang panjang dan ikan, masak sampai matang.",
+            "Buang duri ikan, lalu sajikan dengan nasi."
+          ],
+          "fruit": "Pisang"
+        },
+        {
+          "id": "2-5-dadar-teri-kelor",
+          "title": "Nasi Telur Dadar Teri Kelor",
+          "servings": 3,
+          "vessel": "piring",
+          "ingredients": [
+            {
+              "food": "nasi",
+              "g": 300,
+              "note": "3 centong"
+            },
+            {
+              "food": "telur",
+              "g": 150,
+              "note": "3 butir"
+            },
+            {
+              "food": "teri",
+              "g": 45,
+              "note": "segar, buang kepala"
+            },
+            {
+              "food": "kelor",
+              "g": 20,
+              "note": "daun muda"
+            },
+            {
+              "food": "minyak-kelapa",
+              "g": 20,
+              "note": "2 sdm"
+            }
+          ],
+          "instructions": [
+            "Cincang teri segar dan daun kelor.",
+            "Kocok telur, lalu campur dengan teri dan kelor.",
+            "Dadar dengan minyak kelapa di api kecil sampai kedua sisi matang.",
+            "Potong-potong dan sajikan dengan nasi."
+          ],
+          "fruit": "Pepaya"
+        },
+        {
+          "id": "2-5-perkedel-jagung-udang",
+          "title": "Perkedel Jagung Udang, Bening Kangkung",
+          "servings": 3,
+          "vessel": "piring",
+          "ingredients": [
+            {
+              "food": "jagung",
+              "g": 240,
+              "note": "sisir, tumbuk kasar"
+            },
+            {
+              "food": "udang",
+              "g": 105,
+              "note": "kupas, cincang"
+            },
+            {
+              "food": "telur",
+              "g": 50,
+              "note": "1 butir"
+            },
+            {
+              "food": "tepung-beras",
+              "g": 60,
+              "note": "6 sdm"
+            },
+            {
+              "food": "kangkung",
+              "g": 90,
+              "note": "1 ikat kecil"
+            },
+            {
+              "food": "minyak-kelapa",
+              "g": 40,
+              "note": "4 sdm"
+            },
+            "Sedikit garam beryodium",
+            "Air 500 ml"
+          ],
+          "instructions": [
+            "Campur jagung, udang, telur, tepung beras, dan garam.",
+            "Goreng tipis per sendok makan dengan minyak kelapa sampai matang, lalu tiriskan.",
+            "Didihkan air, masukkan kangkung, dan masak 2 menit.",
+            "Sajikan perkedel dengan sayur bening."
+          ],
+          "fruit": "Mangga"
+        },
+        {
+          "id": "2-5-nugget-tembang-rumput-laut",
+          "title": "Nasi Nugget Tembang Rumput Laut",
+          "servings": 3,
+          "vessel": "piring",
+          "ingredients": [
+            {
+              "food": "nasi",
+              "g": 240,
+              "note": "2,5 centong"
+            },
+            {
+              "food": "tembang",
+              "g": 105,
+              "note": "tanpa duri, haluskan"
+            },
+            {
+              "food": "rumput-laut",
+              "g": 45,
+              "note": "rebus, cincang halus"
+            },
+            {
+              "food": "telur",
+              "g": 50,
+              "note": "1 butir"
+            },
+            {
+              "food": "tepung-beras",
+              "g": 30,
+              "note": "3 sdm"
+            },
+            {
+              "food": "minyak-kelapa",
+              "g": 20,
+              "note": "2 sdm"
+            },
+            "Sedikit garam beryodium"
+          ],
+          "instructions": [
+            "Campur ikan tembang, rumput laut, telur, tepung beras, dan garam.",
+            "Ratakan di loyang yang dioles minyak, lalu kukus 25 menit.",
+            "Dinginkan dan potong sesuai selera anak.",
+            "Panggang sebentar dengan sisa minyak sampai kecokelatan. Sajikan dengan nasi."
+          ],
+          "fruit": "Pisang"
+        }
+      ]
+    },
+    {
+      "ageGroup": "ibu-hamil",
+      "label": "IBU HAMIL",
+      "recipes": [
+        {
+          "id": "ibu-hamil-pallumara-bandeng",
+          "title": "Nasi Pallumara Bandeng Kangkung",
+          "servings": 3,
+          "vessel": "piring",
+          "ingredients": [
+            {
+              "food": "nasi",
+              "g": 600,
+              "note": "6 centong"
+            },
+            {
+              "food": "bandeng",
+              "g": 300,
+              "note": "3 potong besar"
+            },
+            {
+              "food": "kangkung",
+              "g": 240,
+              "note": "1 ikat"
+            },
+            {
+              "food": "tomat",
+              "g": 90,
+              "note": "1 buah besar"
+            },
+            {
+              "food": "bawang-merah",
+              "g": 30,
+              "note": "iris"
+            },
+            {
+              "food": "bawang-putih",
+              "g": 12,
+              "note": "cincang"
+            },
+            {
+              "food": "minyak-kelapa",
+              "g": 30,
+              "note": "3 sdm"
+            },
+            "Kunyit, serai, air asam jawa, dan garam beryodium secukupnya",
+            "Air 750 ml"
+          ],
+          "instructions": [
+            "Tumis bawang merah, bawang putih, kunyit, dan serai dengan sebagian minyak.",
+            "Tuang air dan air asam jawa, didihkan, lalu masukkan bandeng dan tomat.",
+            "Masak sampai bandeng matang penuh.",
+            "Tumis kangkung dengan sisa minyak sampai layu.",
+            "Sajikan dengan nasi."
+          ],
+          "fruit": "Mangga"
+        },
+        {
+          "id": "ibu-hamil-kembung-kuah-kuning",
+          "title": "Nasi Kembung Kuah Kuning Kelor Tempe",
+          "servings": 3,
+          "vessel": "piring",
+          "ingredients": [
+            {
+              "food": "nasi",
+              "g": 600,
+              "note": "6 centong"
+            },
+            {
+              "food": "kembung",
+              "g": 240,
+              "note": "3 potong besar"
+            },
+            {
+              "food": "tempe",
+              "g": 75,
+              "note": "3 potong"
+            },
+            {
+              "food": "kelor",
+              "g": 45,
+              "note": "1,5 genggam"
+            },
+            {
+              "food": "santan",
+              "g": 150,
+              "note": "15 sdm"
+            },
+            {
+              "food": "minyak-kelapa",
+              "g": 15,
+              "note": "1,5 sdm"
+            },
+            "Bawang, kunyit, serai, dan garam beryodium secukupnya",
+            "Air 500 ml"
+          ],
+          "instructions": [
+            "Tumis bumbu dengan minyak kelapa sampai harum.",
+            "Tuang air dan santan, lalu masukkan tempe dan ikan.",
+            "Masak sampai ikan matang penuh, lalu masukkan daun kelor.",
+            "Masak 2 menit dan sajikan dengan nasi."
+          ],
+          "fruit": "Pepaya matang"
+        },
+        {
+          "id": "ibu-hamil-sup-kuda-kacang-hijau",
+          "title": "Nasi Sup Daging Kuda Kacang Hijau",
+          "servings": 3,
+          "vessel": "mangkuk",
+          "ingredients": [
+            {
+              "food": "nasi",
+              "g": 600,
+              "note": "6 centong"
+            },
+            {
+              "food": "kuda",
+              "g": 315,
+              "note": "tanpa lemak, potong kecil"
+            },
+            {
+              "food": "kacang-hijau",
+              "g": 120,
+              "note": "12 sdm"
+            },
+            {
+              "food": "labu",
+              "g": 150,
+              "note": "potong dadu"
+            },
+            {
+              "food": "minyak-kelapa",
+              "g": 30,
+              "note": "3 sdm"
+            },
+            "Bawang, jahe, serai, dan garam beryodium secukupnya",
+            "Air 1 liter"
+          ],
+          "instructions": [
+            "Rebus daging kuda dengan jahe dan serai sampai empuk dan matang penuh.",
+            "Tumis bawang dengan minyak, lalu masukkan ke rebusan daging.",
+            "Tambahkan labu dan kacang hijau rebus, masak sampai labu empuk.",
+            "Sajikan dengan nasi."
+          ],
+          "fruit": "Mangga"
+        },
+        {
+          "id": "ibu-hamil-barobbo-udang-telur",
+          "title": "Barobbo Udang Telur",
+          "servings": 3,
+          "vessel": "mangkuk",
+          "ingredients": [
+            {
+              "food": "jagung",
+              "g": 600,
+              "note": "sisir dari 6 tongkol"
+            },
+            {
+              "food": "udang",
+              "g": 180,
+              "note": "kupas"
+            },
+            {
+              "food": "telur",
+              "g": 150,
+              "note": "3 butir, rebus matang"
+            },
+            {
+              "food": "kelor",
+              "g": 45,
+              "note": "1,5 genggam"
+            },
+            {
+              "food": "bayam",
+              "g": 90,
+              "note": "1 mangkuk kecil"
+            },
+            {
+              "food": "labu",
+              "g": 150,
+              "note": "potong dadu"
+            },
+            {
+              "food": "minyak-kelapa",
+              "g": 25,
+              "note": "2,5 sdm"
+            },
+            "Bawang, serai, dan garam beryodium secukupnya",
+            "Air 1,5 liter"
+          ],
+          "instructions": [
+            "Rebus jagung, labu, dan serai sampai lunak dan mengental.",
+            "Tumis bawang dan udang dengan minyak sampai udang matang penuh.",
+            "Masukkan udang, kelor, dan bayam ke bubur jagung. Masak 3 menit.",
+            "Sajikan dengan telur rebus."
+          ],
+          "fruit": "Pisang"
+        },
+        {
+          "id": "ibu-hamil-layang-urap-rumput-laut",
+          "title": "Nasi Layang Bakar, Rumput Laut, Telur",
+          "servings": 3,
+          "vessel": "piring",
+          "ingredients": [
+            {
+              "food": "nasi",
+              "g": 600,
+              "note": "6 centong"
+            },
+            {
+              "food": "layang",
+              "g": 225,
+              "note": "3 potong"
+            },
+            {
+              "food": "telur",
+              "g": 150,
+              "note": "3 butir, rebus matang"
+            },
+            {
+              "food": "rumput-laut",
+              "g": 120,
+              "note": "rebus, potong pendek"
+            },
+            {
+              "food": "kacang-panjang",
+              "g": 150,
+              "note": "potong pendek, rebus"
+            },
+            {
+              "food": "minyak-kelapa",
+              "g": 30,
+              "note": "3 sdm"
+            },
+            "Jeruk nipis, bawang, kunyit, dan garam beryodium secukupnya"
+          ],
+          "instructions": [
+            "Lumuri ikan dengan jeruk nipis, kunyit, garam, dan sebagian minyak, lalu bakar sampai matang penuh.",
+            "Tumis bawang dengan sisa minyak sampai harum.",
+            "Aduk rumput laut dan kacang panjang rebus dengan tumisan bawang.",
+            "Sajikan dengan nasi dan telur rebus."
+          ],
+          "fruit": "Pepaya matang"
+        }
+      ]
+    }
+  ]
+}

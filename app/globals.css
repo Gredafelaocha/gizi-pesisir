@@ -1,0 +1,124 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+:root {
+  /* Butta Bulaeng palette, shared with Photobooth Pabiringa: ink brown, sun gold, laut teal, sand */
+  --ink: #3d1f10;
+  --gold: #f6ad2e;
+  --laut: #1b6472;
+  --sand-2: #f3e3c8;
+  --background: #fff4e0;
+  --foreground: var(--ink);
+  --card: #ffffff;
+  --card-foreground: var(--ink);
+  --popover: #ffffff;
+  --popover-foreground: var(--ink);
+  --primary: var(--laut);
+  --primary-foreground: #ffffff;
+  --secondary: #f6e7cc;
+  --secondary-foreground: var(--ink);
+  --muted: #f8ecd6;
+  --muted-foreground: #6b4a36;
+  --accent: #fde3ad;
+  --accent-foreground: var(--ink);
+  --destructive: #b3261e;
+  --border: #e3cfae;
+  --input: var(--ink);
+  --ring: #1b647266;
+  --urgent: #b3261e;
+  --attention: #9a4f00;
+  --ok: #115e36;
+  --neutral-status: #6b4a36;
+  --radius: 0.875rem;
+  --font-sans: var(--font-baloo), system-ui, sans-serif;
+  --font-display: var(--font-baloo), system-ui, sans-serif;
+}
+
+@theme inline {
+  --color-ink: var(--ink);
+  --color-gold: var(--gold);
+  --color-laut: var(--laut);
+  --color-sand-2: var(--sand-2);
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-urgent: var(--urgent);
+  --color-attention: var(--attention);
+  --color-ok: var(--ok);
+  --color-neutral-status: var(--neutral-status);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --font-sans: var(--font-sans);
+  --font-display: var(--font-display);
+}
+
+@layer base {
+  * {
+    border-color: var(--border);
+  }
+
+  :focus-visible {
+    outline: 3px solid var(--laut);
+    outline-offset: 3px;
+  }
+}
+
+@layer components {
+  /* White card with an ink outline, as on Photobooth Pabiringa */
+  .box {
+    border: 2px solid var(--ink);
+    border-radius: 18px;
+    background-color: #fff;
+  }
+
+  /* Sea divider drawn in the logo's teal */
+  .wave {
+    height: 28px;
+    background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='28'%3E%3Cpath d='M0 14 Q20 0 40 14 T80 14' fill='none' stroke='%231b6472' stroke-width='5' stroke-linecap='round'/%3E%3C/svg%3E")
+      repeat-x center / 80px 28px;
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+  background-color: var(--background);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  font-size: 1rem;
+  line-height: 1.55;
+  min-height: 100dvh;
+  overflow-x: hidden;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
