@@ -1,4 +1,4 @@
-# Gizi Pesisir
+# Gizi Pesisir Pabiringa dan Biringkassi
 
 Kalkulator status gizi standar WHO (balita, anak 5–12 tahun, dewasa), panduan MPASI, dan saran pangan lokal Kelurahan Pabiringa dan Biringkassi, Jeneponto.
 

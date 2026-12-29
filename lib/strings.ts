@@ -1,9 +1,9 @@
 export const strings = {
-  appName: "GIZI PESISIR",
+  appName: "GIZI PESISIR PABIRINGA DAN BIRINGKASSI",
   appFullName: "Portal Edukasi Nutrisi & Tumbuh Kembang Anak",
   /** Short brand + expansion for UI lockups */
   appNameWithFull:
-    "GIZI PESISIR (Portal Edukasi Nutrisi & Tumbuh Kembang Anak)",
+    "GIZI PESISIR PABIRINGA DAN BIRINGKASSI (Portal Edukasi Nutrisi & Tumbuh Kembang Anak)",
   tagline:
     "Cek status gizi balita, anak 5–12 tahun, dan orang dewasa dengan standar WHO, lalu pilih pangan lokal yang bergizi.",
   landingHeadline: "Dari timbangan ke piring makan anak, dalam hitungan detik.",
